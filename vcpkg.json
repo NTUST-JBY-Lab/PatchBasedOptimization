@@ -1,0 +1,13 @@
+{
+  "name": "pbo-texture",
+  "version-string": "0.1.0",
+  "description": "Patch-Based Optimization for Image-Based Texture Mapping (Bi et al. 2017)",
+  "dependencies": [
+    { "name": "opencv4", "default-features": false, "features": [ "tiff", "png", "jpeg" ] },
+    { "name": "embree", "default-features": false, "features": [ "geometry-triangle" ] },
+    "eigen3",
+    "happly",
+    "tinyobjloader",
+    "cli11"
+  ]
+}
